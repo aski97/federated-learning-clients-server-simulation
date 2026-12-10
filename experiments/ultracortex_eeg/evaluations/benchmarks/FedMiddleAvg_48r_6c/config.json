@@ -1,0 +1,31 @@
+{
+  "name": "FedMiddleAvg_48r_6c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedMiddleAvg",
+    "params": null
+  },
+  "number_clients": 6,
+  "number_rounds": 48,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.56901,
+    "final_loss": 0.701726,
+    "best_accuracy": 0.603659,
+    "best_accuracy_round": 16,
+    "min_loss": 0.674896,
+    "min_loss_round": 25
+  },
+  "source_files": {
+    "accuracy": {
+      "path": "examples/ultracortex_eeg/evaluations/accuracy_FedMiddleAvg_48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "loss": {
+      "path": "examples/ultracortex_eeg/evaluations/loss_FedMiddleAvg_48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    }
+  },
+  "derived_files": [],
+  "notes": "Migrated from the old flat layout: hyper-parameters, local epochs and versions were not recorded."
+}

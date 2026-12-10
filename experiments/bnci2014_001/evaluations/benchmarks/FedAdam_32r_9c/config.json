@@ -1,0 +1,39 @@
+{
+  "name": "FedAdam_32r_9c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedAdam",
+    "params": null
+  },
+  "number_clients": 9,
+  "number_rounds": 32,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.703704,
+    "final_loss": 0.517836,
+    "best_accuracy": 0.708333,
+    "best_accuracy_round": 31,
+    "min_loss": 0.514889,
+    "min_loss_round": 31
+  },
+  "source_files": {
+    "accuracy": {
+      "path": "examples/BNCI2014_001/evaluations/accuracy_FedAdam_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "loss": {
+      "path": "examples/BNCI2014_001/evaluations/loss_FedAdam_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "nodes/accuracy": {
+      "path": "examples/BNCI2014_001/evaluations/nodes/accuracy_FedAdam_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "nodes/loss": {
+      "path": "examples/BNCI2014_001/evaluations/nodes/loss_FedAdam_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    }
+  },
+  "derived_files": [],
+  "notes": "Migrated from the old flat layout: hyper-parameters, local epochs and versions were not recorded."
+}

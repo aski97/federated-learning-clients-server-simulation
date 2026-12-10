@@ -1,0 +1,39 @@
+{
+  "name": "FedAvg_64r_10c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedAvg",
+    "params": null
+  },
+  "number_clients": 10,
+  "number_rounds": 64,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.958974,
+    "final_loss": 0.152094,
+    "best_accuracy": 0.958974,
+    "best_accuracy_round": 62,
+    "min_loss": 0.126831,
+    "min_loss_round": 56
+  },
+  "source_files": {
+    "accuracy": {
+      "path": "examples/mnist/evaluations/accuracy_FedAvg_64rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "loss": {
+      "path": "examples/mnist/evaluations/loss_FedAvg_64rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "nodes/accuracy": {
+      "path": "examples/mnist/evaluations/nodes/accuracy_FedAvg_64rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "nodes/loss": {
+      "path": "examples/mnist/evaluations/nodes/loss_FedAvg_64rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    }
+  },
+  "derived_files": [],
+  "notes": "Migrated from the old flat layout: hyper-parameters, local epochs and versions were not recorded."
+}

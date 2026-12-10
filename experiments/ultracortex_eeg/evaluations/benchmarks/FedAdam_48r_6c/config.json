@@ -1,0 +1,31 @@
+{
+  "name": "FedAdam_48r_6c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedAdam",
+    "params": null
+  },
+  "number_clients": 6,
+  "number_rounds": 48,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.593221,
+    "final_loss": 1.089558,
+    "best_accuracy": 0.606241,
+    "best_accuracy_round": 25,
+    "min_loss": 0.914908,
+    "min_loss_round": 12
+  },
+  "source_files": {
+    "accuracy": {
+      "path": "examples/ultracortex_eeg/evaluations/accuracy_FedAdam_48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "loss": {
+      "path": "examples/ultracortex_eeg/evaluations/loss_FedAdam_48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    }
+  },
+  "derived_files": [],
+  "notes": "48 rounds obtained by combining two 24-round runs (second run resumed from the weights of the first) with combine_data.py: round 0 of the second run is dropped."
+}

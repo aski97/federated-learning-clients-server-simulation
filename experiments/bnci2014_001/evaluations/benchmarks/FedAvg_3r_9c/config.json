@@ -1,0 +1,34 @@
+{
+  "name": "FedAvg_3r_9c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedAvg",
+    "params": null
+  },
+  "number_clients": 9,
+  "number_rounds": 3,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.651235,
+    "final_loss": 0.609928,
+    "best_accuracy": 0.694444,
+    "best_accuracy_round": 2,
+    "min_loss": 0.584975,
+    "min_loss_round": 2
+  },
+  "source_files": {
+    "nodes/accuracy": {
+      "path": "evaluations/nodes/accuracy_FedAvg_3rounds.npy",
+      "added_in": "1078d58 2025-10-18 refactor: improve example directory"
+    },
+    "nodes/loss": {
+      "path": "evaluations/nodes/loss_FedAvg_3rounds.npy",
+      "added_in": "1078d58 2025-10-18 refactor: improve example directory"
+    }
+  },
+  "derived_files": [
+    "accuracy.npy = mean over nodes of nodes/accuracy.npy",
+    "loss.npy = mean over nodes of nodes/loss.npy"
+  ],
+  "notes": "Found in the repository root evaluations/ (server launched from the repo root). Attributed to BNCI2014_001 because it has 9 nodes and was committed together with BNCI2014_001 changes. Only per-node files existed: averages derived as mean over nodes (same formula used by the server)."
+}

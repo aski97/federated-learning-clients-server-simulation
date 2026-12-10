@@ -1,0 +1,39 @@
+{
+  "name": "FedMiddleAvg_32r_9c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedMiddleAvg",
+    "params": null
+  },
+  "number_clients": 9,
+  "number_rounds": 32,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.686728,
+    "final_loss": 0.555831,
+    "best_accuracy": 0.686728,
+    "best_accuracy_round": 32,
+    "min_loss": 0.555831,
+    "min_loss_round": 32
+  },
+  "source_files": {
+    "accuracy": {
+      "path": "examples/BNCI2014_001/evaluations/accuracy_FedMiddleAvg_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "loss": {
+      "path": "examples/BNCI2014_001/evaluations/loss_FedMiddleAvg_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "nodes/accuracy": {
+      "path": "examples/BNCI2014_001/evaluations/nodes/accuracy_FedMiddleAvg_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    },
+    "nodes/loss": {
+      "path": "examples/BNCI2014_001/evaluations/nodes/loss_FedMiddleAvg_32rounds.npy",
+      "added_in": "eb54e20 2024-06-27 Updated BNCI 2014 experiment"
+    }
+  },
+  "derived_files": [],
+  "notes": "Migrated from the old flat layout: hyper-parameters, local epochs and versions were not recorded."
+}

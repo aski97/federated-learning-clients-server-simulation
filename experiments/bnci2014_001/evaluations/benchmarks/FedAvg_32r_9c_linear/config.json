@@ -1,0 +1,174 @@
+{
+  "name": "FedAvg_32r_9c_linear",
+  "created_at": "2026-12-09T01:48:17",
+  "algorithm": {
+    "name": "FedAvg",
+    "params": {
+      "weighted": true
+    }
+  },
+  "number_clients": 9,
+  "number_rounds": 32,
+  "clients": {
+    "1": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 7.646
+    },
+    "2": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 9.513
+    },
+    "3": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 8.312
+    },
+    "4": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 10.985
+    },
+    "5": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 8.965
+    },
+    "6": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 8.808
+    },
+    "7": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 7.665
+    },
+    "8": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 7.661
+    },
+    "9": {
+      "local_update": "train",
+      "epochs": 5,
+      "batch_size": 32,
+      "n_train_samples": 216,
+      "n_test_samples": 72,
+      "optimizer": "SGD",
+      "learning_rate": 0.009999999776482582,
+      "loss": "CategoricalCrossentropy",
+      "training_execution_time_s": 7.722
+    }
+  },
+  "metadata": {
+    "dataset": "BNCI2014_001"
+  },
+  "summary": {
+    "final_accuracy": 0.753086,
+    "final_loss": 0.530504,
+    "best_accuracy": 0.753086,
+    "best_accuracy_round": 32,
+    "min_loss": 0.530504,
+    "min_loss_round": 32
+  },
+  "timing": {
+    "total_s": 86.04,
+    "wait_clients_s": 54.16,
+    "federated_s": 31.88,
+    "rounds_s": [
+      20.68,
+      0.7,
+      0.48,
+      0.27,
+      0.24,
+      0.23,
+      0.23,
+      0.96,
+      0.22,
+      0.23,
+      0.23,
+      0.23,
+      0.27,
+      0.24,
+      0.23,
+      0.24,
+      0.24,
+      0.21,
+      0.23,
+      0.23,
+      0.25,
+      0.27,
+      0.23,
+      0.22,
+      0.23,
+      0.26,
+      0.23,
+      0.23,
+      0.24,
+      0.24,
+      0.22,
+      0.23
+    ]
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "tensorflow": "2.20.0",
+    "keras": "3.16.0"
+  },
+  "git": {
+    "commit": "5f3f694",
+    "dirty": true
+  },
+  "promoted_from": "2026-12-09_014817_FedAvg_32r_9c_linear_e5_final"
+}

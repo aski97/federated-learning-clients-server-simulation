@@ -1,0 +1,34 @@
+{
+  "name": "FedAvg_30r_9c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedAvg",
+    "params": null
+  },
+  "number_clients": 9,
+  "number_rounds": 30,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.691358,
+    "final_loss": 0.984308,
+    "best_accuracy": 0.70216,
+    "best_accuracy_round": 2,
+    "min_loss": 0.589026,
+    "min_loss_round": 2
+  },
+  "source_files": {
+    "nodes/accuracy": {
+      "path": "evaluations/nodes/accuracy_FedAvg_30rounds.npy",
+      "added_in": "6e95a52 2025-10-18 Improve logging and robustness: TCPServer graceful shutdown, accept-timeout and thread fixes; TCPClient logging, socket options and connect retry"
+    },
+    "nodes/loss": {
+      "path": "evaluations/nodes/loss_FedAvg_30rounds.npy",
+      "added_in": "6e95a52 2025-10-18 Improve logging and robustness: TCPServer graceful shutdown, accept-timeout and thread fixes; TCPClient logging, socket options and connect retry"
+    }
+  },
+  "derived_files": [
+    "accuracy.npy = mean over nodes of nodes/accuracy.npy",
+    "loss.npy = mean over nodes of nodes/loss.npy"
+  ],
+  "notes": "Found in the repository root evaluations/ (server launched from the repo root). Attributed to BNCI2014_001 because it has 9 nodes and was committed together with BNCI2014_001 changes. Only per-node files existed: averages derived as mean over nodes (same formula used by the server)."
+}

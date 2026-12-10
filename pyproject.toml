@@ -1,7 +1,39 @@
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "federated_sim"
+name = "foedus"
 version = "0.1.0"
+description = "Federated learning with TensorFlow/Keras, from in-process simulation to deployment over interchangeable transports"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "tensorflow",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "psutil",
+    "h5py",
+]
+
+[project.optional-dependencies]
+eeg = [  # EEG experiments (BNCI2014_001, Ultracortex, noisy clients)
+    "moabb",
+    "pyriemann",
+]
+viz = [  # model diagrams
+    "visualkeras",
+]
+
+[project.scripts]
+foedus-results = "foedus.results.cli:main"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

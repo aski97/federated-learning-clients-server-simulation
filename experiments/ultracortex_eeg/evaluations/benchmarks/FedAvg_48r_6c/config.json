@@ -1,0 +1,50 @@
+{
+  "name": "FedAvg_48r_6c",
+  "legacy": true,
+  "algorithm": {
+    "name": "FedAvg",
+    "params": null
+  },
+  "number_clients": 6,
+  "number_rounds": 48,
+  "clients": null,
+  "summary": {
+    "final_accuracy": 0.613701,
+    "final_loss": 0.727913,
+    "best_accuracy": 0.613701,
+    "best_accuracy_round": 48,
+    "min_loss": 0.673966,
+    "min_loss_round": 7
+  },
+  "source_files": {
+    "accuracy": {
+      "path": "examples/ultracortex_eeg/evaluations/accuracy_FedAvg_48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "loss": {
+      "path": "examples/ultracortex_eeg/evaluations/loss_FedAvg_48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "nodes/parts/accuracy_r00-24": {
+      "path": "examples/ultracortex_eeg/evaluations/nodes/accuracy_FedAvg_0-24rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "nodes/parts/accuracy_r24-48": {
+      "path": "examples/ultracortex_eeg/evaluations/nodes/accuracy_FedAvg_24-48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "nodes/parts/loss_r00-24": {
+      "path": "examples/ultracortex_eeg/evaluations/nodes/loss_FedAvg_0-24rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    },
+    "nodes/parts/loss_r24-48": {
+      "path": "examples/ultracortex_eeg/evaluations/nodes/loss_FedAvg_24-48rounds.npy",
+      "added_in": "66e7ba9 2024-07-02 Updated README.md"
+    }
+  },
+  "derived_files": [
+    "nodes/accuracy.npy = concat(nodes/parts/accuracy_r00-24, nodes/parts/accuracy_r24-48) dropping round 0 of later parts",
+    "nodes/loss.npy = concat(nodes/parts/loss_r00-24, nodes/parts/loss_r24-48) dropping round 0 of later parts"
+  ],
+  "notes": "48 rounds obtained by combining two 24-round runs (second run resumed from the weights of the first) with combine_data.py: round 0 of the second run is dropped."
+}

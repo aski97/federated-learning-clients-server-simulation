@@ -1,5 +1,22 @@
+# Python / tooling
 /.venv/
-/.idea/
-*.egg-info/
-
 __pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE
+/.idea/
+/.vscode/
+
+# Simulation outputs: logs and individual runs (evaluations/benchmarks/ stays tracked)
+client_logs/
+*.log
+experiments/*/weights/
+**/evaluations/runs/
+
+# Downloaded papers (third-party PDFs, not redistributed)
+/papers/
+
+# Raw-data caches (rebuilt from the public datasets)
+experiments/bnci2014_001/dataset/raw_cache/
